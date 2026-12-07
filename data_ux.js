@@ -487,7 +487,7 @@ FileZilla로 접속 후, 아래 경로에서 해당 모델의 .hex 파일을 And
      {label:"FileZilla 다운로드",url:"https://filezilla-project.org/download.php#close"},
      {label:"Android 파일 전송 다운로드 (Mac)",url:"https://www.softonic.kr/download/android-file-transfer/mac/post-download?dt=internalDownload"},
    ]},
-  {id:209,title:"설정 - 외부 조작 잠금 문구",credits:{PM:"Luke",PL:"Kane",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["SP4000T","PD20","PD5"],state:"적용됨",date:"2026.07.21",author:"Ellie",authorInitial:"E",status:"작성",statusText:"UX/PM 확인",
+  {id:209,title:"설정 - 외부 조작 잠금 - 문구 정의",credits:{PM:"Luke",PL:"Kane",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["SP4000T","PD20","PD5"],state:"적용됨",date:"2026.07.21",author:"Ellie",authorInitial:"E",status:"작성",statusText:"UX/PM 확인",
    desc:"PD5·SP4000T·PD20의 '외부 조작 잠금' 안내 문구가 제품별 잠금 방식(SW/HW·스위치 위치) 차이로 상이. SP4000T는 화면상태·위치 표현을 빼고 'Lock 버튼을 누르면 잠깁니다'로 확정.",
    body:`■■■ 배경
 
@@ -566,7 +566,7 @@ PD20 문구에는 '기기 측면의 Hold 스위치'라고 위치가 명시돼 �
 | PD series | 미적용 | 확인 필요 |`,
    tags:["RC","배터리보호모드","배터리","충전상한","충전","BatteryProtection","Battery","설정","SP4000T"],
    links:[]},
-  {id:211,title:"Auto EQ - 헤드폰 맞춤 자동 보정 기능 정의",credits:{PM:"Luke",UX:"Ellie",Dev:"Patrick"},category:"기능 히스토리",labels:["결정"],models:["PD30","PD20"],state:"미적용",date:"2026.09.08",author:"Ellie",authorInitial:"E",
+  {id:211,title:"Auto EQ",credits:{PM:"Luke",UX:"Ellie",Dev:"Patrick"},category:"기능 히스토리",labels:["결정"],models:["PD30","PD20"],state:"미적용",date:"2026.09.08",author:"Ellie",authorInitial:"E",
    desc:"헤드폰·타깃 선택 시 오픈소스 측정 DB 기반 보정 커브를 자동 적용하는 Auto EQ 정의. 기존 EQ와 통합(메뉴명 EQ), 메뉴 안 Auto EQ / User EQ 탭 구성. PD20 선 반영, PD30 탑재 예정.",
    body:`■■ 결론
 
@@ -662,11 +662,11 @@ PD20 문구에는 '기기 측면의 Hold 스위치'라고 위치가 명시돼 �
      {label:"AuralTune_mockup.html",url:"files/AuralTune_mockup.html"}
    ],
    links:[{label:"AutoEQ",url:"https://autoeq.app/"},{label:"FiiO Control Auto EQ",url:"https://fiiocontrol.fiio.com/equalizer/auto-eq"},{label:"개발 목업(Patrick)",url:"files/AuralTune_mockup.html"},{label:"용어사전 — EQ",url:"#search:EQ"}]},
-  {id:212,title:"스크린 락 - EU 사이버 보안 규제 대응",credits:{PM:"Luke",PL:"Kane",UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.09.30",author:"Ellie",authorInitial:"E",
-   desc:"EU 사이버 보안 규제 대응을 위한 스크린 락(Screen Lock) 신규 정의. 패턴·PIN(4~8자리) 2종, 잠금 없음 선택 불가, 최초 설정(Provision) 시 Skip 없이 필수 설정. PD30 탑재 예정.",
+  {id:212,title:"Screen Lock - EU 사이버 보안 규제 대응",credits:{PM:"Luke",PL:"Kane",UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.09.30",author:"Ellie",authorInitial:"E",
+   desc:"EU 사이버 보안 규제 대응을 위한 Screen Lock(화면 잠금) 신규 정의. 패턴·PIN(4~8자리) 2종, 잠금 없음 선택 불가, 최초 설정(Provision) 시 Skip 없이 필수 설정. PD30 탑재 예정.",
    body:`■■ 결론
 
-EU 사이버 보안 규제 대응을 위해 스크린 락(화면 잠금) 기능이 추가되었습니다.
+EU 사이버 보안 규제 대응을 위해 Screen Lock(화면 잠금) 기능이 추가되었습니다.
 잠금 방식은 패턴 / PIN 2종이며, "잠금 없음"은 선택할 수 없습니다.
 최초 설정(Provision) 과정에서 패턴 또는 PIN을 반드시 설정해야 하며, 이 단계는 건너뛸 수 없습니다.
 패턴/PIN 분실 시 사용자 복구 방법은 없으며, 1차로 서비스센터 초기화로 안내합니다.
@@ -762,7 +762,7 @@ PIN · [설정>시스템>잠금 방식]
 - 패턴/PIN 분실 복구: 서비스센터 초기화(1차), Luke 추가 문의 중`,
    tags:["스크린락","스크린 락","ScreenLock","Screen Lock","화면잠금","화면 잠금","잠금","패턴","PIN","Provision","보안","EU","CRA","사이버보안","설정","PD30"],
    links:[{label:"UX 히스토리 — 외부 조작 잠금 문구",url:"#search:외부 조작 잠금"}]},
-  {id:213,title:"AK Mirror - 앱 서랍 미러링 기능 정의",credits:{PM:"Luke",PL:"Kane",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.07.24",author:"Ellie",authorInitial:"E",
+  {id:213,title:"AK Mirror",credits:{PM:"Luke",PL:"Kane",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.07.24",author:"Ellie",authorInitial:"E",
    desc:"DAP 화면을 수신 기기로 전송하는 AK Mirror 신규 정의. 앱 서랍 아이콘 하나로 미러링 시작·중지·업데이트·설치 처리, 상태는 아이콘 색·서브라벨로 표시. 다중 수신 기기 미지원.",
    body:`■■ 결론
 
@@ -814,7 +814,7 @@ AK Mirror는 앱 서랍의 아이콘 하나로 미러링 시작·중지, 업데�
 | 업데이트·설치 | 전역 토스트, 업데이트는 초기 설치와 동일 방식 |`,
    tags:["AKMirror","AK Mirror","미러링","Mirroring","앱서랍","App drawer","Edge Server","PD30"],
    links:[]},
-  {id:214,title:"상태바 - 아이콘 배치 순서 및 표시 기준",credits:{PM:"Jay, Luke",UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["규칙"],models:["PD30","SP4000T"],state:"미적용",date:"2026.08.04",author:"Ellie",authorInitial:"E",
+  {id:214,title:"Status",credits:{PM:"Jay, Luke",UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["규칙"],models:["PD30","SP4000T"],state:"미적용",date:"2026.08.04",author:"Ellie",authorInitial:"E",
    desc:"상태바 아이콘 배치 순서와 항목별 표시 기준 정의. 우측 배터리·시계 고정, 조건부 아이콘은 좌측으로 확장. Gapless·EQ·Crossfeed 미노출, DAR 유지. PD30부터 반영, 동일 칩셋 SP4000T RC 적용.",
    body:`■■ 결론
 
@@ -946,7 +946,7 @@ EU CRA 규제 대응으로 계정 보안을 강화하였습니다 (Mary 요청).
 
 - 기존 팝업들의 PW 노출 방식(눈 아이콘)은 여유 있을 때 RC로 맞춰 반영 예정`,
    tags:["AK File Drop","AKFileDrop","파일드롭","File Drop","FTP","CRA","EU","보안","계정","비밀번호","RC","MTK8395","PD30","SP4000T"],
-   links:[{label:"UX 히스토리 — 스크린 락",url:"#search:스크린 락"}]},
+   links:[{label:"UX 히스토리 — Screen Lock",url:"#search:Screen Lock"}]},
   {id:216,title:"HDM+ · Gain - AMP 메뉴 분리",credits:{PM:"Luke",PL:"Kane",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.10.15",author:"Ellie",authorInitial:"E",
    desc:"기존 AMP(Normal / HDM / HDM+) 통합 메뉴를 High Driving Mode+(On/Off)와 Gain(Low/Mid/High)으로 분리. 알림 패널은 AMP 버튼 제거·HDM+ 추가, Gain은 미반영.",
    body:`■■ 결론
@@ -1039,7 +1039,7 @@ Wi-Fi 연결 시 구글 드라이브에 로그인해 드라이브 속 음악 파
 - 커스텀 계정 전환 팝업 UX: 드라이브 요금제 개편으로 개발 홀딩 (261126)`,
    tags:["Network Drive","네트워크 드라이브","네트워크드라이브","구글 드라이브","Google Drive","클라우드","스트리밍","라이브러리","폴더","PD30"],
    links:[]},
-  {id:218,title:"Dual SD card - SD 카드 2슬롯 대응",credits:{PL:"Kane",UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.12.04",author:"Ellie",authorInitial:"E",
+  {id:218,title:"Dual SD card",credits:{PL:"Kane",UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.12.04",author:"Ellie",authorInitial:"E",
    desc:"SD 카드 슬롯이 2개인 PD30 대응 정의. 알림 패널·라이브러리>폴더·시스템 정보 SD 카드 화면 대상, 번호는 슬롯 고정(●/○ = 1/2), 섹션별 안전 제거·지우기 독립, 지우기는 별도 화면 → 팝업으로 변경.",
    body:`■■ 결론
 
