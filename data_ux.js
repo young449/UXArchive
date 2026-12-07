@@ -487,7 +487,7 @@ FileZilla로 접속 후, 아래 경로에서 해당 모델의 .hex 파일을 And
      {label:"FileZilla 다운로드",url:"https://filezilla-project.org/download.php#close"},
      {label:"Android 파일 전송 다운로드 (Mac)",url:"https://www.softonic.kr/download/android-file-transfer/mac/post-download?dt=internalDownload"},
    ]},
-  {id:209,title:"설정 - 외부 조작 잠금 - 문구 정의",credits:{PM:"Luke",PL:"Kane",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["SP4000T","PD20","PD5"],state:"적용됨",date:"2026.07.21",author:"Ellie",authorInitial:"E",status:"작성",statusText:"UX/PM 확인",
+  {id:209,title:"외부 조작 잠금 - 문구 정의",credits:{PM:"Luke",PL:"Kane",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["SP4000T","PD20","PD5"],state:"적용됨",date:"2026.07.21",author:"Ellie",authorInitial:"E",status:"작성",statusText:"UX/PM 확인",
    desc:"PD5·SP4000T·PD20의 '외부 조작 잠금' 안내 문구가 제품별 잠금 방식(SW/HW·스위치 위치) 차이로 상이. SP4000T는 화면상태·위치 표현을 빼고 'Lock 버튼을 누르면 잠깁니다'로 확정.",
    body:`■■■ 배경
 
@@ -541,7 +541,7 @@ PD20 문구에는 '기기 측면의 Hold 스위치'라고 위치가 명시돼 �
      {src:"images/history/Lock_pd5_quick.png",caption:"Lock_pd5_quick.png"}
    ],
    links:[{label:"Figma_UX",url:"https://www.figma.com/design/pat4EALAOO9XW7Hynp30Md/UX_Crimson_F_U?node-id=9368-9568&t=nQHmOPn112ZLgran-1"}]},
-  {id:210,title:"설정 - 배터리 보호 모드 상한값 선택",credits:{PM:"Jay, Luke",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["SP4000T"],state:"적용됨",date:"2026.04.29",author:"Ellie",authorInitial:"E",
+  {id:210,title:"배터리 보호 모드 - 상한값 선택",credits:{PM:"Jay, Luke",UX:"Ellie"},category:"기능 히스토리",labels:["결정"],models:["SP4000T"],state:"적용됨",date:"2026.04.29",author:"Ellie",authorInitial:"E",
    desc:"기존 85% 단일 고정이던 배터리 보호 모드 충전 상한값을 80/85/90/95% 4단계 중 사용자가 직접 선택하도록 변경. SP4000T부터 적용.",
    body:`■■ 결론
 
@@ -990,7 +990,7 @@ EU CRA 규제 대응으로 계정 보안을 강화하였습니다 (Mary 요청).
 - Gain 값: Normal / High 2단계 검토 중, 개발 논의 후 결정 (Luke 261029)`,
    tags:["HDM+","HDM","High Driving Mode+","High Driving Mode","Gain","게인","AMP","앰프","알림패널","설정","PD30"],
    links:[{label:"UX 히스토리 — 설정 레이블",url:"#search:레이블"},{label:"용어사전 — AMP",url:"#search:AMP"}]},
-  {id:217,title:"Network Drive - 구글 드라이브 음원 탐색·재생",credits:{UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.10.29",author:"Ellie",authorInitial:"E",
+  {id:217,title:"Network Drive (구글 드라이브 음원 탐색·재생)",credits:{UX:"Ellie",Dev:"Mary"},category:"기능 히스토리",labels:["결정"],models:["PD30"],state:"미적용",date:"2026.10.29",author:"Ellie",authorInitial:"E",
    desc:"Wi-Fi 연결 시 구글 드라이브에 로그인해 드라이브 속 음악 파일을 탐색·재생하는 Network Drive 신규 정의. 라이브러리>폴더 진입, 토큰 자동 갱신, 옵션 버튼으로 계정 전환·로그아웃, 이름순(바이트)·폴더 우선 정렬.",
    body:`■■ 결론
 
